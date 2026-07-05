@@ -1,0 +1,81 @@
+@font-face {
+  font-family: "Vines Sans";
+  src: url("VinesSans-Regular.otf") format("opentype");
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  font-family: "Vines Sans", sans-serif;
+}
+
+h1 {
+  text-align: center;
+  font-size: 200px;
+  color: white;
+}
+
+.hero {
+  position: relative;
+  background-image: url("vines-bg.jpg");
+  isolation: isolate;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.hero::after {
+  position: absolute;
+  background: black;
+  inset: 0;
+  content: "";
+  z-index: -1;
+  opacity: 0.5;
+}
+
+.hero a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 40px;
+  text-decoration: none;
+  font-size: 28px;
+  background: white;
+  border-radius: 10px;
+}
+
+.import-code {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+.import-code p {
+  margin-top: 32px;
+  font-size: 48px;
+}
+
+.code-snippet {
+  margin-top: 28px;
+  background: #f4f4f4;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 32px;
+  font-size: 32px;
+}
